@@ -1,1 +1,2 @@
-# ai-skills
+# Skills
+Skills used for AI
